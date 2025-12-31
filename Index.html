@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #video{
+        position:absolute;
+        top:0;
+        left:0;
+    }
+     #output{
+        position:absolute;
+        top:0;
+        left:0;
+        z-index: 10;
+    }
+    
+</style>
+<body>
+    <h1>hello world</h1>
+    <h2>Squats: <span id="squatCount">0</span></h2>
+    <h2>Push-ups: <span id="pushupCount">0</span></h2>
+
+   <div style="position: relative; width: 640px; height: 480px;">
+  <video id="video" width="640" height="480" autoplay playsinline></video>
+  <canvas id="output" width="640" height="480"></canvas>
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs" ></script>
+     <script src="script.js" defer></script>
+</body>
+</html>
